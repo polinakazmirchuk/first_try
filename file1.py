@@ -1,3 +1,3 @@
 n = int(input())
 b = int(input())
-print(n+b)
+print(f"n+b = {n+b}")
